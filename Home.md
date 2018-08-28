@@ -1,15 +1,39 @@
-# Get Started guide with OPTIGA™ Trust X Evaluation Kit
+# Get Started with OPTIGA™ Trust X Evaluation Kit
+
+## Introduction
 
 ## Project structure
-The project consist of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust X hostcode [repository](https://github.com/Infineon/optiga-trust-x).
+The project consist of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust X hostcode [repository][optiga_repo].
 This is a ready to work DAVE™ project prepared to demonstarte features of the OPTIGA™ Trust X security chip.
 
 ## Getting the code
 You can either [clone the code](https://services.github.com/on-demand/github-cli/clone-repo-cli) from the Infineon's github or dwonload a zip package and import it into DAVE™.
 
 ## Getting the DAVE™
+You can download the latest version of DAVE™ IDE from the [official website](https://infineoncommunity.com/dave-download_ID645). You need to get used to the concept of Eclipse IDE.
 
 ## DAVE™ Project Setup
+### Import the Project
+Open the follwing dialog window _File->Import...->Infineon->DAVE Project_
+Depending on how did you get you have two options:
+1. If you have cloned the repository then set "Select Root Directory" and browse till the cloned getstarted-optiga-trust-x folder. In this case you should see the _xmc\_application_ project appear. Figure below depicts the final result.
+2. If you have downloaded the .zip archive then set "Select Archive File" and browse to the downloaded archive file. You should see the _xmc\_application_ project appear. Figure below depicts the final result.
 
+![Import][dave_import]
+
+At the end you need to press _Finish_
+
+The final project should be similar to what is depicted in the picture below
+
+![Import and Ready to Build][dave_import_1]
 
 ## Build and Debug
+To build the project you need to press the _Project->Build Active Project_ menu item. Below you can find a successful build output in a console
+
+![Build Result][build]
+
+
+[dave_import]: https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_x_getstarted_import.jpg
+[dave_import_1]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_import_1.jpg
+[build]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_build.jpg
+[optiga_repo]: https://github.com/Infineon/optiga-trust-x
