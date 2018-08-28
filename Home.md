@@ -12,14 +12,18 @@ You can either [clone the code](https://services.github.com/on-demand/github-cli
 ## Getting the DAVE™
 You can download the latest version of DAVE™ IDE from the [official website](https://infineoncommunity.com/dave-download_ID645). You need to get used to the concept of Eclipse IDE.
 
-## DAVE™ Project Setup
-### Import the Project
+## Work with Get Started project in DAVE™
+
+### Import
 Open the follwing dialog window _File->Import...->Infineon->DAVE Project_
 Depending on how did you get you have two options:
 1. If you have cloned the repository then set "Select Root Directory" and browse till the cloned getstarted-optiga-trust-x folder. In this case you should see the _xmc\_application_ project appear. Figure below depicts the final result.
 2. If you have downloaded the .zip archive then set "Select Archive File" and browse to the downloaded archive file. You should see the _xmc\_application_ project appear. Figure below depicts the final result.
 
-![Import][dave_import]
+<p align="center">
+  <img width="500"
+src="https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_x_getstarted_import.jpg">
+</p>
 
 At the end you need to press _Finish_
 
@@ -27,11 +31,26 @@ The final project should be similar to what is depicted in the picture below
 
 ![Import and Ready to Build][dave_import_1]
 
-## Build and Debug
+## Build
 To build the project you need to press the _Project->Build Active Project_ menu item. Below you can find a successful build output in a console
 
 ![Build Result][build]
 
+## Flash and Debug
+OPTIGA™ Trust X evaluation kit has build-in debugger, which can be accessed via the Micro USB Port on the **right** side, as depicted below.
+
+<p align="center">
+  <img src="https://www.infineon.com/export/sites/default/_images/product/evaluation-boards/OPTIGA-trust-x-eval-kit.jpg_123076721.jpg">
+</p>
+
+In order to Debug/Flash the board you need to create a new debug configuration via DAVE™. For this you need to click on a green bug symbol on the DAVE™ instrument panel and press it. Afterwords you need to create a new "GDB SEGGER J-Link Debugging" by double clicking on  it. The result should look similar to the figure below
+
+<p align="center">
+  <img width="700" 
+  src="https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_debug.jpg">
+</p>
+
+You don't need to change any paremetr in the configuration, just click the Debug button (the board should be connected to your PC)
 
 [dave_import]: https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_x_getstarted_import.jpg
 [dave_import_1]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_import_1.jpg
