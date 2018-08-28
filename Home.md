@@ -1,19 +1,40 @@
 # Get Started with OPTIGA™ Trust X Evaluation Kit
 
+<a name="top"></a>
+
+[tocstart]: # (toc start)
+
+  * [Introduction](#introduction)
+  * [Project Structure](#project_structure)
+  * [Getting the code](#getting_the_code)
+  * [Getting DAVE™](#getting_dave)
+  * [Work with Get Started project in DAVE™](#work_with_project)
+      * [Import](#import_project)
+      * [Build](#build_project)
+      * [Flash and Debug](#flash_debug_project)
+
+[tocend]: # (toc end)
+
+<a name="introduction"></a>
 ## Introduction
 
+<a name="project_structure"></a>
 ## Project structure
 The project consist of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust X hostcode [repository][optiga_repo].
 This is a ready to work DAVE™ project prepared to demonstarte features of the OPTIGA™ Trust X security chip.
 
+<a name="getting_the_code"></a>
 ## Getting the code
 You can either [clone the code](https://services.github.com/on-demand/github-cli/clone-repo-cli) from the Infineon's github or dwonload a zip package and import it into DAVE™.
 
-## Getting the DAVE™
+<a name="getting_dave"></a>
+## Getting DAVE™
 You can download the latest version of DAVE™ IDE from the [official website](https://infineoncommunity.com/dave-download_ID645). You need to get used to the concept of Eclipse IDE.
 
+<a name="work_with_project"></a>
 ## Work with Get Started project in DAVE™
 
+<a name="import_project"></a>
 ### Import
 Open the follwing dialog window _File->Import...->Infineon->DAVE Project_
 Depending on how did you get you have two options:
@@ -31,12 +52,18 @@ The final project should be similar to what is depicted in the picture below
 
 ![Import and Ready to Build][dave_import_1]
 
-## Build
+[Top](#top)
+
+<a name="build_project"></a>
+### Build
 To build the project you need to press the _Project->Build Active Project_ menu item. Below you can find a successful build output in a console
 
 ![Build Result][build]
 
-## Flash and Debug
+[Top](#top)
+
+<a name="flash_debug_project"></a>
+### Flash and Debug
 OPTIGA™ Trust X evaluation kit has build-in debugger, which can be accessed via the Micro USB Port on the **right** side, as depicted below.
 
 <p align="center">
@@ -50,9 +77,18 @@ In order to Debug/Flash the board you need to create a new debug configuration v
   src="https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_debug.jpg">
 </p>
 
-You don't need to change any paremetr in the configuration, just click the Debug button (the board should be connected to your PC)
+You don't need to change any parameter in the configuration, just click the Debug button (the board should be connected to your PC)
+
+You might be requested to update the firmware of the SEGGER J-Link Debugger. It is recommended to update it when requested.
+
+The result debug session should be similar to the figure below
+
+![DAVE™ Debug][debugsession]
+
+[Top](#top)
 
 [dave_import]: https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_x_getstarted_import.jpg
 [dave_import_1]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_import_1.jpg
 [build]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_build.jpg
+[debugsession]: https://raw.githubusercontent.com/Infineon/Assets/master/Pictures/optiga_trust_x_getstarted_debugsession.jpg
 [optiga_repo]: https://github.com/Infineon/optiga-trust-x
