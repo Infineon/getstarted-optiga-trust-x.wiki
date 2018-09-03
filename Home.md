@@ -25,7 +25,12 @@ This is a ready to work DAVE™ project prepared to demonstarte features of the 
 
 <a name="getting_the_code"></a>
 ## Getting the code
-You can either [clone the code](https://services.github.com/on-demand/github-cli/clone-repo-cli) from the Infineon's github or dwonload a zip package and import it into DAVE™.
+There are at least several ways to get the code. There are the following:
+1) Clone it using Git GUI client ([Windows](https://gitforwindows.org/)) with the following command:
+```c
+git clone --recurse-submodules https://github.com/Infineon/getstarted-optiga-trust-x.git
+```
+2) Download the latest [zip package](https://github.com/Infineon/getstarted-optiga-trust-x/archive/master.zip) with the source code and import it into DAVE™.
 
 <a name="getting_dave"></a>
 ## Getting DAVE™
