@@ -12,6 +12,7 @@
       * [Import](#import_project)
       * [Build](#build_project)
       * [Flash and Debug](#flash_debug_project)
+  * [Code footprint](#code_footprint)
 
 [tocend]: # (toc end)
 
@@ -89,6 +90,11 @@ You might be requested to update the firmware of the SEGGER J-Link Debugger. It 
 The result debug session should be similar to the figure below
 
 ![DAVE™ Debug][debugsession]
+
+<a name="code_footprint"></a>
+## Code footprint
+
+All measurements in [this](https://github.com/Infineon/optiga-trust-x/wiki/Code-Footprint) Wiki entry were performed with the setup explained above 
 
 [Top](#top)
 
