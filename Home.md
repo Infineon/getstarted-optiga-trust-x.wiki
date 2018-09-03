@@ -12,7 +12,6 @@
       * [Import](#import_project)
       * [Build](#build_project)
       * [Flash and Debug](#flash_debug_project)
-  * [Code footprint](#code_footprint)
 
 [tocend]: # (toc end)
 
@@ -26,12 +25,7 @@ This is a ready to work DAVE™ project prepared to demonstarte features of the 
 
 <a name="getting_the_code"></a>
 ## Getting the code
-There are at least several ways to get the code. There are the following:
-1) Clone it using Git GUI client ([Windows](https://gitforwindows.org/)) with the following command:
-```c
-git clone --recurse-submodules https://github.com/Infineon/getstarted-optiga-trust-x.git
-```
-2) Download the latest [zip package](https://github.com/Infineon/getstarted-optiga-trust-x/archive/master.zip) with the source code and import it into DAVE™.
+You can either [clone the code](https://services.github.com/on-demand/github-cli/clone-repo-cli) by  from the Infineon's github or dwonload a zip package and import it into DAVE™.
 
 <a name="getting_dave"></a>
 ## Getting DAVE™
@@ -90,12 +84,6 @@ You might be requested to update the firmware of the SEGGER J-Link Debugger. It 
 The result debug session should be similar to the figure below
 
 ![DAVE™ Debug][debugsession]
-
-[Top](#top)
-
-<a name="code_footprint"></a>
-## Code Footprint
-For the exact numbers measured for the Get Started Guide please refer to the [Wiki page](https://github.com/Infineon/optiga-trust-x/wiki/Code-Footprint) of the OPTIGA™ Trust X hostcode
 
 [Top](#top)
 
