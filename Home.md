@@ -22,7 +22,7 @@
 <a name="project_structure"></a>
 ## Project structure
 The project consist of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust X hostcode [repository][optiga_repo].
-This is a ready to work DAVE™ project prepared to demonstarte features of the OPTIGA™ Trust X security chip.
+This is a ready to work DAVE™ project prepared to demonstrate features of the OPTIGA™ Trust X security chip.
 
 <a name="getting_the_code"></a>
 ## Getting the code
