@@ -1,6 +1,6 @@
 # XMC4500 Relax Kit
 
-![XMC4500 Relax Kit V1](https://github.com/Infineon/Assets/raw/master/Pictures/trustx_evalkit_xmc4500.jpg)
+![XMC4500 Relax Kit V1](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_x_evalkit_xmc4500.jpg)
 
 | No.  | Item | Description |
 | ------------- | ------------- | ------------- |
