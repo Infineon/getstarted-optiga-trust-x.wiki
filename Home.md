@@ -26,12 +26,10 @@ This is a ready to work DAVE™ project prepared to demonstrate features of the 
 
 <a name="getting_the_code"></a>
 ## Getting the code
-There are several ways to get the code:
-1) clone the repository with the [Git GUI](https://gitforwindows.org/) by issuing the following command
+Clone the repository with the [Git GUI](https://gitforwindows.org/) by issuing the following command
 ```
 git clone --recursive https://github.com/Infineon/getstarted-optiga-trust-x.git
 ```
-2) Alternatively you can download a [zip package](https://github.com/Infineon/getstarted-optiga-trust-x/archive/master.zip) and import it into DAVE™.
 
 <a name="getting_dave"></a>
 ## Getting DAVE™
