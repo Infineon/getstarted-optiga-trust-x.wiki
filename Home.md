@@ -91,12 +91,13 @@ The result debug session should be similar to the figure below
 
 <a name="debug_output"></a>
 ## Debug output
-In see debug output via uart to have to attacher this [adapter](https://www.sparkfun.com/products/12731) to the evalkit.
+In see debug output via uart to have to attach this [adapter](https://www.sparkfun.com/products/12731) to the evalkit.
 
-Adapter -> XMC4500
-Rx  -> P5.0
-Tx  -> P5.1
-GND -> GND
+
+`Adapter -> XMC4500`
+`Rx  -> P5.0`
+`Tx  -> P5.1`
+`GND -> GND`
 
 <a name="code_footprint"></a>
 ## Code footprint
