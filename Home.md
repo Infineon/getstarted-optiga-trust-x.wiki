@@ -102,9 +102,8 @@ In see debug output via uart to have to attach this [adapter](https://www.sparkf
 Use a terminal programm like putty on windows with baudrate 9600 to connect to the kit.
 <p align="center">
   <img width="500"
-src="https://raw.githubusercontent.com/Infineon/getstarted-optiga-trust-x/asset/xmc_pinout.PNG">
+src="https://raw.githubusercontent.com/Infineon/getstarted-optiga-trust-x/master/asset/xmc_pinout.PNG">
 </p> 
-![here](https://github.com/Infineon/getstarted-optiga-trust-x/tree/master/asset/xmc_pinout.PNG)
 
 <a name="code_footprint"></a>
 ## Code footprint
