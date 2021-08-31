@@ -30,6 +30,9 @@ Clone the repository with the [Git GUI](https://gitforwindows.org/) by issuing t
 ```
 git clone --recursive https://github.com/Infineon/getstarted-optiga-trust-x.git
 ```
+<a name="getting_jlink"></a>
+## Getting Jlink™
+Download the latest version from [here](https://www.segger.com/downloads/jlink/).
 
 <a name="getting_dave"></a>
 ## Getting DAVE™
